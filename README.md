@@ -1,36 +1,93 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AwaazCare
 
-## Getting Started
+**Healthcare that speaks your language.**
 
-First, run the development server:
+AwaazCare is a voice-first healthcare interface designed to bridge the gap between high-tech utility and human empathy. It empowers elderly patients, low-literacy users, and healthcare providers to interact with medical systems using natural voice commands in their native languages.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+![AwaazCare Hero](/public/hero-preview.png) *Note: Add a screenshot here if available*
+
+## 🌟 Features
+
+*   **Voice-First Interface**: No typing required. Just speak to book appointments, check prescriptions, or get medical advice.
+*   **Raycast-Inspired Dark Mode**: A premium, high-contrast aesthetic designed for clarity and visual comfort (`#050505` background).
+*   **Multilingual Support**: Fluent in 12+ Indian languages including Hindi, Tamil, and Punjabi.
+*   **Accessibility First**: Designed for 70+ age groups with large touch targets, clear typography (Inter), and high contrast.
+*   **Instant Prescriptions**: Automated prescription generation and delivery via WhatsApp.
+*   **Family Updates**: Automatically keep family members informed about patient status.
+*   **Bank-Grade Privacy**: HIPAA compliant encryption and data handling.
+
+## 🛠️ Tech Stack
+
+*   **Framework**: [Next.js 14](https://nextjs.org/) (App Router)
+*   **Styling**: [Tailwind CSS](https://tailwindcss.com/) (v4 alpha / PostCSS)
+*   **Animations**: [Framer Motion](https://www.framer.com/motion/)
+*   **Icons**: [Phosphor Icons](https://phosphoricons.com/)
+*   **Font**: [Inter](https://fonts.google.com/specimen/Inter) (Google Fonts)
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+*   Node.js 18.17 or later
+*   npm or yarn
+
+### Installation
+
+1.  Clone the repository:
+    ```bash
+    git clone https://github.com/yourusername/awaazcare.git
+    cd awaazcare
+    ```
+
+2.  Install dependencies:
+    ```bash
+    npm install
+    # or
+    yarn install
+    ```
+
+3.  Run the development server:
+    ```bash
+    npm run dev
+    ```
+
+4.  Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+## 📂 Project Structure
+
+```
+├── app/
+│   ├── book-demo/      # Book a Demo page
+│   ├── doctors/        # For Doctors page
+│   ├── patients/       # For Patients page
+│   ├── tech/           # Our Tech page
+│   ├── globals.css     # Global styles & Tailwind theme
+│   ├── layout.tsx      # Root layout
+│   └── page.tsx        # Landing page
+├── components/
+│   ├── Footer.tsx      # Global footer
+│   ├── Hero.tsx        # Hero section with voice interaction demo
+│   ├── InteractiveDemo.tsx # Scroll-triggered voice-to-UI animation
+│   ├── Navbar.tsx      # Sticky glassmorphism navigation
+│   ├── SocialProof.tsx # Partner hospital ticker
+│   └── TrustGrid.tsx   # Feature showcase (Bento grid)
+└── public/             # Static assets
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🎨 Design System
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+*   **Colors**:
+    *   Background: `#050505` (Deep Black)
+    *   Surface: `#121212` (Dark Grey)
+    *   Accent Primary: `#FF6363` (Coral Red)
+    *   Accent Secondary: `#8B5CF6` (Violet)
+*   **Typography**: `Inter` for all text, ensuring readability and a modern feel.
+*   **Visuals**: Glassmorphism, subtle noise textures, and ambient glow effects.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🤝 Contributing
 
-## Learn More
+Contributions are welcome! Please feel free to submit a Pull Request.
 
-To learn more about Next.js, take a look at the following resources:
+## 📄 License
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is licensed under the MIT License.
